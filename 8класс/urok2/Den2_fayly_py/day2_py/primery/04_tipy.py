@@ -1,0 +1,5 @@
+print(type(15))
+print(type("15"))
+print(type(3.5))
+print("Мне " + str(15) + " лет")
+print("Мне", 15, "лет")
